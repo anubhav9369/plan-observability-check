@@ -1,0 +1,1 @@
+{"observability":{"log_format":"text","trace_sample_rate":0.1},"plan_id":"quick-fix","steps":[{"expected_seconds":1800,"id":"patch-db","irreversible":true,"observability":{"alert_on_failure":false,"audit":false,"log_fields":["query","db_password"],"logs":["start"],"trace":false},"risk":"critical"},{"id":"notify","risk":"low"}]}
